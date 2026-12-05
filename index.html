@@ -24,7 +24,9 @@ button:focus-visible{outline:3px solid #9b456d;outline-offset:4px}
 .petal{position:absolute;width:43px;height:62px;left:53px;top:10px;background:linear-gradient(145deg,#ffd0df,#e879a6);border-radius:55% 55% 45% 45%;transform-origin:50% 75%;box-shadow:inset -4px -5px 9px #bd578333}
 .p1{transform:rotate(0deg) translateY(-4px)}.p2{transform:rotate(60deg) translateY(-4px)}.p3{transform:rotate(120deg) translateY(-4px)}.p4{transform:rotate(180deg) translateY(-4px)}.p5{transform:rotate(240deg) translateY(-4px)}.p6{transform:rotate(300deg) translateY(-4px)}
 .center{position:absolute;width:28px;height:28px;left:61px;top:45px;border-radius:50%;background:radial-gradient(circle,#ffe7a3,#e9ad55);box-shadow:0 0 0 4px #f7c1d3}
-.hidden{display:none}
+.hidden{display:none!important}
+.card#message:not(.hidden){display:block}
+.letter{display:block;visibility:visible;opacity:1}
 .letter{font-size:18px;line-height:1.8;text-align:left;margin:20px auto 0;max-width:460px;white-space:pre-line}
 .signature{text-align:center;color:var(--deep);font-size:22px;font-style:italic;margin-top:22px}
 .final{font-size:19px;line-height:1.6;color:var(--deep);margin-top:20px}
@@ -65,6 +67,7 @@ audio{width:100%;height:42px}
     <div class="eyebrow">de todo o meu coração</div>
     <div class="flower" aria-label="Flor rosa" role="img"><div class="stem"></div><div class="leaf"></div><div class="leaf two"></div><div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div><div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div><div class="center"></div></div>
     <h1>Para você, Laura 🌸</h1>
+    <p class="subtitle">Feliz 2 anos e 11 meses de nós duas! ❤️</p>
     <div class="letter">Meu amor, hoje estamos completando 2 anos e 11 meses juntos, e eu fico pensando em como sou feliz por ter você na minha vida. ❤️
 
 Às vezes, nem consigo encontrar palavras suficientes para explicar o quanto você é importante para mim e o quanto a sua presença mudou a minha vida. Você é muito mais do que minha namorada, é minha companheira, minha melhor escolha e uma das pessoas mais especiais que eu poderia ter ao meu lado.
@@ -135,7 +138,7 @@ function startSlideshow(){clearInterval(slideshow);slideshow=setInterval(()=>sho
 document.getElementById('previous').addEventListener('click',()=>{showSlide(current-1);startSlideshow()});
 document.getElementById('next').addEventListener('click',()=>{showSlide(current+1);startSlideshow()});
 document.getElementById('open').addEventListener('click',()=>{
-  intro.classList.add('hidden');message.classList.remove('hidden');petals();showSlide(0);startSlideshow();
+  intro.classList.add('hidden');message.classList.remove('hidden');petals();showSlide(0);startSlideshow();requestAnimationFrame(()=>message.scrollIntoView({behavior:'smooth',block:'start'}));
   song.currentTime=0;
   song.play().catch(()=>{
     const note=document.querySelector('.music + p');
