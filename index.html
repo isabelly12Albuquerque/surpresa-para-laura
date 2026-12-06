@@ -40,12 +40,9 @@ button.secondary{background:#f7e4ec;color:#99506f;box-shadow:none}
 .slide-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transform:scale(1.015);transition:opacity .7s ease,transform 6s ease}
 .slide-frame img.active{opacity:1;transform:scale(1.04);z-index:1}
 .caption{font-style:italic;color:#9b5875;margin-top:12px}
-.admire-caption{min-height:82px;display:grid;place-items:center;padding:10px 8px;font-size:16px;line-height:1.6}
-.admire-photo{width:100%;height:100%;object-fit:contain;display:block;opacity:1;transition:opacity .3s ease}
-.admire-tag{font:600 10px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#b66b8a;margin-top:14px}
 .controls{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:14px}
 .controls button{padding:9px 15px}
-#counter,#admireCounter{font:12px Arial;color:#a77b8d;min-width:56px}
+#counter{font:12px Arial;color:#a77b8d;min-width:56px}
 .dots{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;max-width:340px;margin:13px auto 0}
 .dot{width:7px;height:7px;border-radius:50%;background:#e8b4c9;cursor:pointer;transition:transform .2s,background .2s}
 .dot.active{background:#b6537f;transform:scale(1.35)}
@@ -89,7 +86,7 @@ audio{width:100%;height:42px}
 </section>
 
 <section class="card hidden" id="experience">
-  <div class="progress" id="progress"><span class="done"></span><span></span><span></span><span></span><span></span></div>
+  <div class="progress" id="progress"><span class="done"></span><span></span><span></span><span></span></div>
   
   <section class="chapter active" data-chapter="0">
     <div class="kicker">capítulo 1 · nossas lembranças</div>
@@ -107,54 +104,21 @@ audio{width:100%;height:42px}
           <img src="./fotos/foto-07.webp" alt="Nossa lembrança 7">
           <img src="./fotos/foto-08.webp" alt="Nossa lembrança 8">
           <img src="./fotos/foto-09.webp" alt="Nossa lembrança 9">
-          <img src="./fotos/foto-10.webp" alt="Nossa lembrança 10">
-          <img src="./fotos/foto-11.webp" alt="Nossa lembrança 11">
-          <img src="./fotos/foto-12.webp" alt="Nossa lembrança 12">
-          <img src="./fotos/foto-13.webp" alt="Nossa lembrança 13">
-          <img src="./fotos/foto-14.webp" alt="Nossa lembrança 14">
-          <img src="./fotos/foto-15.webp" alt="Nossa lembrança 15">
-          <img src="./fotos/foto-16.webp" alt="Nossa lembrança 16">
-          <img src="./fotos/foto-17.webp" alt="Nossa lembrança 17">
-          <img src="./fotos/foto-18.webp" alt="Nossa lembrança 18">
-          <img src="./fotos/foto-19.webp" alt="Nossa lembrança 19">
-          <img src="./fotos/foto-20.webp" alt="Nossa lembrança 20">
         </div>
         <div class="caption">Nossos momentos, meu lugar favorito ✨</div>
       </div>
       <div class="controls">
         <button class="secondary" id="previous">←</button>
-        <span id="counter">1 / 20</span>
+        <span id="counter">1 / 9</span>
         <button class="secondary" id="next">→</button>
       </div>
       <div class="dots" id="dots"></div>
     </div>
-    <div class="nav"><button class="next">Continuar nossa história →</button></div>
+    <div class="nav"><button class="next">Ver nosso tempo juntas →</button></div>
   </section>
 
   <section class="chapter" data-chapter="1">
-    <div class="kicker">capítulo 2 · tudo que admiro em você</div>
-    <h1>Você é ainda mais<br>especial do que imagina 🌷</h1>
-    <p class="copy">Quero que você veja um pouquinho do quanto eu admiro a pessoa incrível que é. Cada foto me lembra uma das tantas razões pelas quais tenho orgulho de você.</p>
-    <div class="gallery">
-      <div class="polaroid">
-        <div class="slide-frame" id="admireFrame">
-          <img id="admirePhoto" class="admire-photo" src="./fotos/foto-12.webp" alt="Laura e Isabelly com o leãozinho">
-        </div>
-        <div class="admire-tag" id="admireTag">sua coragem</div>
-        <div class="caption admire-caption" id="admireCaption">Eu admiro a sua coragem. Mesmo quando as coisas ficam difíceis, você encontra forças para continuar. Você é muito mais forte do que imagina. ❤️</div>
-      </div>
-      <div class="controls">
-        <button class="secondary" id="admirePrevious" aria-label="Mensagem anterior">←</button>
-        <span id="admireCounter">1 / 4</span>
-        <button class="secondary" id="admireNext" aria-label="Próxima mensagem">→</button>
-      </div>
-      <div class="dots" id="admireDots"></div>
-    </div>
-    <div class="nav"><button class="secondary back">← Voltar</button><button class="next">Ver nosso tempo juntas →</button></div>
-  </section>
-
-  <section class="chapter" data-chapter="2">
-    <div class="kicker">capítulo 3 · nosso tempo</div>
+    <div class="kicker">capítulo 2 · nosso tempo</div>
     <h1>O meu tempo favorito<br>é com você ⏳</h1>
     <p class="copy">Desde 6 de janeiro de 2024, a vida ganhou mais abraços, risadas e motivos para sorrir. E ainda quero viver infinitos momentos ao seu lado.</p>
     <div class="time-grid">
@@ -167,8 +131,8 @@ audio{width:100%;height:42px}
     <div class="nav"><button class="secondary back">← Voltar</button><button class="next">Quero ler sua carta 💌</button></div>
   </section>
 
-  <section class="chapter" data-chapter="3">
-    <div class="kicker">capítulo 4 · de todo meu coração</div>
+  <section class="chapter" data-chapter="2">
+    <div class="kicker">capítulo 3 · de todo meu coração</div>
     <h1>Tudo que sinto<br>por você, Laura 🌸</h1>
     <p class="copy">Feliz 2 anos e 11 meses de nós duas! ❤️</p>
     <div class="letter">Meu amor, hoje estamos completando 2 anos e 11 meses de nós duas, e eu fico pensando em como sou feliz por ter você na minha vida. ❤️
@@ -187,7 +151,7 @@ Feliz 2 anos e 11 meses para nós! Que seja apenas mais uma etapa de uma vida in
     <div class="nav"><button class="secondary back">← Voltar</button><button class="next">Tem mais uma surpresa 🎁</button></div>
   </section>
 
-  <section class="chapter" data-chapter="4">
+  <section class="chapter" data-chapter="3">
     <div class="kicker">último capítulo · um presente para você</div>
     <h1>Ainda tenho uma<br>pergunta, meu amor…</h1>
     <p class="copy">Obrigada por fazer parte da minha vida e por construir essa história comigo. Abra seu último presente. 💗</p>
@@ -234,7 +198,7 @@ function hearts(){
   }
 }
 
-// Carrossel do primeiro capítulo (20 fotos)
+// Carrossel do primeiro capítulo (9 fotos)
 const imgs=[...document.querySelectorAll('#slideFrame img')];
 const dots=document.getElementById('dots');
 imgs.forEach((_,i)=>{
@@ -259,42 +223,6 @@ function slideshow(){
 
 document.getElementById('previous').onclick=()=>{showSlide(slide-1);slideshow();};
 document.getElementById('next').onclick=()=>{showSlide(slide+1);slideshow();};
-
-// Carrossel do segundo capítulo (usando as fotos novas + favoritas)
-const admireSlides=[
-  {photo:'./fotos/foto-12.webp',alt:'Laura e Isabelly abraçadas com pelúcia',tag:'sua coragem',text:'Eu admiro a sua coragem. Mesmo quando as coisas ficam difíceis, você encontra forças para continuar. Você é muito mais forte do que imagina. ❤️'},
-  {photo:'./fotos/foto-14.webp',alt:'Abraço no espelho cheio de carinho',tag:'sua dedicação',text:'Eu admiro o quanto você é dedicada. A forma como se entrega ao que é importante para você, sua vontade de crescer e o carinho que coloca nas coisas me inspiram. ✨'},
-  {photo:'./fotos/foto-19.webp',alt:'Juntas na piscina',tag:'sua beleza',text:'Você é linda de tantas formas. No seu sorriso, no seu olhar, no seu jeitinho e até nos detalhes que talvez você nem perceba. Para mim, você é maravilhosa. 🌷'},
-  {photo:'./fotos/foto-20.webp',alt:'Selfie sorrindo juntas',tag:'seu jeito amoroso',text:'Eu amo o seu jeito amoroso, seu cuidado e a forma como demonstra carinho. Seu coração é uma das coisas mais bonitas em você. Tenho muito orgulho da mulher que você é. 💗'}
-];
-let admireSlide=0;
-const admirePhoto=document.getElementById('admirePhoto');
-const admireCaption=document.getElementById('admireCaption');
-const admireTag=document.getElementById('admireTag');
-const admireDots=document.getElementById('admireDots');
-
-admireSlides.forEach((_,i)=>{
-  const d=document.createElement('span');
-  d.className='dot'+(i===0?' active':'');
-  d.onclick=()=>showAdmire(i);
-  admireDots.appendChild(d);
-});
-const admireDotEls=[...admireDots.children];
-
-function showAdmire(n){
-  admireSlide=(n+admireSlides.length)%admireSlides.length;
-  const item=admireSlides[admireSlide];
-  admirePhoto.src=item.photo;
-  admirePhoto.alt=item.alt;
-  admirePhoto.style.opacity='1';
-  admireTag.textContent=item.tag;
-  admireCaption.textContent=item.text;
-  admireDotEls.forEach((d,i)=>d.classList.toggle('active',i===admireSlide));
-  document.getElementById('admireCounter').textContent=(admireSlide+1)+' / '+admireSlides.length;
-}
-
-document.getElementById('admirePrevious').onclick=()=>showAdmire(admireSlide-1);
-document.getElementById('admireNext').onclick=()=>showAdmire(admireSlide+1);
 
 function go(n){
   const chapters=[...document.querySelectorAll('.chapter')];
@@ -350,7 +278,6 @@ document.getElementById('again').onclick=()=>{
   song.pause();
   song.currentTime=0;
   showSlide(0);
-  showAdmire(0);
   document.getElementById('gift').classList.remove('opened');
   document.getElementById('giftMessage').classList.remove('visible');
   document.getElementById('openGift').textContent='Abrir seu presente 🎀';
